@@ -4,9 +4,6 @@
 
 - 🌐 **Portfolio & Web**: [https://shivanshSWE-cmd.github.io](https://shivanshSWE-cmd.github.io)
 - 🐙 **GitHub**: [https://github.com/shivanshSWE-cmd](https://github.com/shivanshSWE-cmd)
-- 💼 **LinkedIn**: [https://www.linkedin.com/in/shivansh-mishra-5220063a5](https://www.linkedin.com/in/shivansh-mishra-5220063a5)
-- 📸 **Instagram**: [@Shiva._SWE](https://instagram.com/Shiva._SWE)
-- 📍 **Location**: Pune, Maharashtra, India
 - ✉️ **Email**: shivanshmishra222006+github@gmail.com
 
 ---
@@ -80,6 +77,4 @@ Systems and full-stack software engineer with deep expertise in low-level Linux 
 - **Website**: [https://shivanshSWE-cmd.github.io](https://shivanshSWE-cmd.github.io)
 - **GitHub**: [https://github.com/shivanshSWE-cmd](https://github.com/shivanshSWE-cmd)
 - **LinkedIn**: [https://www.linkedin.com/in/shivansh-mishra-5220063a5](https://www.linkedin.com/in/shivansh-mishra-5220063a5)
-- **Instagram**: [@Shiva._SWE](https://instagram.com/Shiva._SWE)
-- **Location**: Pune, Maharashtra, India
 - **Email**: shivanshmishra222006+github@gmail.com

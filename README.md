@@ -1,144 +1,82 @@
-<div align="center">
+# Shivansh Mishra (@shivanshSWE-cmd)
 
-  <!-- Dynamic Typing Header Banner -->
-  <a href="https://github.com/shivanshSWE-cmd">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=6366F1&center=true&vcenter=true&width=600&lines=Hi+%F0%9F%90%8B%2C+I'm+Shivansh+Mishra!;Software+Engineer+%26+AI+Researcher;Hackathon+Finalist+%7C+Team+Neural+Defenders;Building+Cybersecurity+%26+OSINT+Tools" alt="Typing Header SVG" />
-  </a>
+**Systems & Full-Stack Engineer | Rust, Linux eBPF/XDP, Python, FastAPI, Next.js | B.Tech CS @ AKTU**
 
-  <h3>🛡️ AI Security Researcher | Full-Stack & Systems Developer | OSINT Enthusiast</h3>
-
-  <p>
-    <a href="https://github.com/shivanshSWE-cmd">
-      <img src="https://komarev.com/ghpvc/?username=shivanshSWE-cmd&color=6366F1&style=flat-square&label=Profile+Views&base=35" alt="Profile Views"/>
-    </a>
-    <img src="https://img.shields.io/badge/Location-India-007ACC?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
-    <img src="https://img.shields.io/badge/Status-B.Tech--CSE-10B981?style=flat-square&logo=scholar&logoColor=white" alt="Status"/>
-    <img src="https://img.shields.io/badge/SIH--2026-Finalist-138808?labelColor=FF6700&style=flat-square&logo=trophy&logoColor=white&v=3" alt="SIH 2026"/>
-  </p>
-
-</div>
+- 🌐 **Portfolio & Web**: [https://shivanshSWE-cmd.github.io](https://shivanshSWE-cmd.github.io)
+- 🐙 **GitHub**: [https://github.com/shivanshSWE-cmd](https://github.com/shivanshSWE-cmd)
+- 💼 **LinkedIn**: [https://www.linkedin.com/in/shivansh-mishra-5220063a5](https://www.linkedin.com/in/shivansh-mishra-5220063a5)
+- 📍 **Location**: Prayagraj, Uttar Pradesh, India
+- ✉️ **Email**: shivanshmishra222006+github@gmail.com
 
 ---
 
-### 👨‍💻 About Me
+## Technical Summary
 
-```
-  ____  _     _                      _       __  __ _     _               
- / ___|| |__ (_)_   __ __ _ _ __ ___| |__   |  \/  (_)___| |__  _ __ __ _ 
- \___ \| '_ \| \ \ / / _` | '_ \/ __| '_ \  | |\/| | / __| '_ \| '__/ _` |
-  ___) | | | | |\ V / (_| | | | \__ \ | | | | |  | | \__ \ | | | | | (_| |
- |____/|_| |_|_| \_/ \__,_|_| |_|___/_| |_| |_|  |_|_|___/_| |_|_|  \__,_|
-```
+Systems and full-stack software engineer with deep expertise in low-level Linux systems programming, kernel networking, post-quantum cryptography, and cloud-native application architectures. Experienced in building high-throughput network applications with **Rust**, **Linux eBPF/XDP**, and **AF_XDP**, as well as scalable distributed web applications with **Python (FastAPI)**, **Next.js**, **TypeScript**, and **Docker**. Smart India Hackathon (SIH 2026) Winner with Team Neural Defenders for real-time voice deepfake and digital arrest defense systems.
 
-- 🎓 **Education**: B.Tech Student in Computer Science & Engineering.
-- 🏆 **Hackathon Achievements**: **Smart India Hackathon (SIH 2026)** Winner with **Team Neural Defenders** — developing *SentinelShield AI* for real-time voice deepfake & digital arrest defense.
-- 🛡️ **Core Focus**: AI Security, Voice Deepfake Detection, Open Source Intelligence (OSINT), & Threat Intelligence.
-- ⚡ **Engineering Philosophy**: Building robust, privacy-first, high-performance software that solves critical real-world problems.
-- 📡 **Offline Tech**: Innovating in decentralized communication (Bluetooth P2P messaging apps without active internet).
+### Core Competencies & Technical Stack
+
+- **Systems & Kernel Networking**: Rust, Linux Kernel, eBPF (Extended Berkeley Packet Filter), XDP (eXpress Data Path), AF_XDP (Zero-Copy UMEM), Socket Programming, Network Protocol Design, C, C++, POSIX APIs.
+- **Cryptography & Security**: Post-Quantum Cryptography (ML-KEM-1024 / Crystals-Kyber, X25519, ChaCha20-Poly1305), Static APK Malware Analysis, Reverse Engineering, OSINT Reconnaissance, Voice Deepfake Detection.
+- **Backend & Cloud Architecture**: Python, FastAPI, AsyncIO, Celery, Node.js, REST APIs, Microservices, PostgreSQL, SQLite, Redis, Docker, Linux Server Administration, Git, CI/CD.
+- **Frontend & Modern Web**: Next.js 14/15, React, TypeScript, Tailwind CSS, Web Audio API, Canvas/SVG Visualizations, Responsive UI/UX.
 
 ---
 
-### 🛠️ Technical Stack & Ecosystem
+## Featured Projects
 
-#### 💻 Languages & Runtimes
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
+### [K-TorNet](https://github.com/shivanshSWE-cmd/k-tornet)
+**Kernel-Native Onion-Routed VPN (Rust, Linux eBPF/XDP, Post-Quantum Cryptography)**
+- High-performance, line-rate onion routing implementation shifting packet steering and filtering directly into the Linux kernel using native **eBPF/XDP** and **AF_XDP (UMEM Zero-Copy)** rings.
+- Implements hybrid post-quantum cryptography combining **X25519** and **ML-KEM-1024** (Kyber) with multi-layer ChaCha20-Poly1305 authenticated encryption.
+- Eliminates TCP head-of-line blocking and userspace context-switch overheads through fixed 514-byte wire cell protocol architecture and kernel-level egress traffic shaping.
+- **Technologies**: `Rust`, `Linux eBPF`, `XDP`, `AF_XDP`, `ML-KEM-1024`, `X25519`, `ChaCha20-Poly1305`, `Network Protocols`.
 
-#### 🤖 AI / ML & Security Arsenal
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-FFD21E?style=for-the-badge)
-![OSINT](https://img.shields.io/badge/OSINT%20Recon-000000?style=for-the-badge&logo=matrix&logoColor=00FF66)
+### [VidNote AI](https://github.com/shivanshSWE-cmd/VidNote-AI)
+**Automated YouTube Stream Frame Extractor & Client-Side PDF Note Compiler**
+- Full-stack study companion that processes video streams, extracts key slide frames using intelligent visual difference analysis, and compiles structured, searchable PDF notes with synchronized timestamps.
+- Architected with an asynchronous **FastAPI** backend leveraging **yt-dlp** and asynchronous **FFmpeg** pipeline workers, paired with a responsive **Next.js 14** frontend containerized via **Docker**.
+- Reduces study and revision time for technical lectures and webinars by over 70% with automatic duplicate frame suppression.
+- **Technologies**: `Python`, `FastAPI`, `Next.js 14`, `TypeScript`, `yt-dlp`, `FFmpeg`, `AsyncIO`, `Docker`, `Tailwind CSS`.
 
-#### 🌐 Web & Mobile Development
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+### [Y2038 Bug Solution Guide](https://github.com/shivanshSWE-cmd/y2038-bug-solution-guide)
+**32-Bit Signed Integer Overflow Mitigation Standards & Production Migration Framework**
+- Comprehensive engineering guide and reference codebase detailing architectural strategies to prevent the Unix Year 2038 epoch timestamp overflow (`time_t` signed 32-bit integer wraparound).
+- Includes ready-to-deploy C/C++ 64-bit migration headers, SQL database schema migration scripts (`INT` to `BIGINT` / `TIMESTAMPTZ` across PostgreSQL, MySQL, SQLite), and microservice API standards (ISO 8601 string timestamps).
+- Provides test fixtures and verification tooling for legacy embedded Linux and enterprise database systems.
+- **Technologies**: `C`, `C++`, `SQL`, `PostgreSQL`, `MySQL`, `Database Migrations`, `Systems Engineering`, `Embedded Linux`.
 
-#### ⚙️ Cloud & DevOps Infrastructure
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+### [APK Analyzer](https://github.com/shivanshSWE-cmd/apk-analyzer)
+**Static Android Malware Detection & Security Vulnerability Audit Platform**
+- Static application security testing (SAST) web engine designed to analyze Android APK binaries without dynamic execution.
+- Dissects Android packages to extract `AndroidManifest.xml`, inspect critical dangerous permissions, track sensitive API invocations, detect intent-filter hijacking vulnerabilities, and verify cryptographic certificates.
+- Generates categorized threat risk scores and visual breakdown reports for mobile security audits.
+- **Technologies**: `Python`, `FastAPI`, `Androguard`, `Static Code Analysis`, `Android Security`, `Malware Analysis`, `TypeScript`.
 
 ---
 
-### 🚀 Featured Repositories & Key Innovations
+## Additional Open Source Repositories
 
-| Project | Description | Tech Stack | Status |
-| :--- | :--- | :--- | :--- |
-| 🛡️ [**SentinelShield AI**](https://github.com/shivanshSWE-cmd/sentinel-shield-ai) | **SIH 2026 Flagship**: Real-time voice deepfake, phishing & digital arrest defense platform (*Team Neural Defenders*). | `Python` `PyTorch` `FastAPI` `Deepfake AI` | 🚀 Active / Hackathon |
-| 📈 [**TradeVision Pro**](https://github.com/shivanshSWE-cmd/tradevision-pro) | Institutional-grade multimodal financial market decoder & neural risk suite. | `JavaScript` `React` `Neural Nets` `Quant` | 🟢 Maintained |
-| 📡 [**Bluchart**](https://github.com/shivanshSWE-cmd/Bluchart) | Internet-free Bluetooth P2P encrypted chat app designed for off-grid connectivity. | `React Native` `TypeScript` `BLE` `P2P` | 🟢 Maintained |
-| 🗺️ [**Earth OSINT Dashboard**](https://github.com/shivanshSWE-cmd/earth-osint-dashboard) | Interactive geospatial OSINT intelligence & threat visualization dashboard. | `TypeScript` `Geospatial` `React` `OSINT` | 🟢 Maintained |
-| 🤖 [**Self-Learning LLM**](https://github.com/shivanshSWE-cmd/self-learning-llm) | Architecture for autonomous self-learning and dynamic continuous fine-tuning LLMs. | `Python` `PyTorch` `Transformers` | 🔬 Experimental |
-| 📝 [**VidNote-AI**](https://github.com/shivanshSWE-cmd/VidNote-AI) | Intelligent multimodal video summarization and automated structured note extractor. | `TypeScript` `AI` `NLP` | 🟢 Maintained |
-| 🔍 [**ShadowLookup**](https://github.com/shivanshSWE-cmd/shadowlookup) | CLI OSINT exposure analysis tool for email/phone breach intelligence & privacy audits. | `Python` `OSINT` `APIs` `Privacy` | 🟢 Maintained |
-| 📜 [**Certi-Flow**](https://github.com/shivanshSWE-cmd/certi-flow) | Automated certificate issuance & verifiable credential generation engine. | `TypeScript` `Node.js` `Workflows` | 🟢 Maintained |
+- **[SentinelShield AI](https://github.com/shivanshSWE-cmd/sentinel-shield-ai)**: Real-time voice deepfake detection and digital arrest defense platform developed for Smart India Hackathon (SIH 2026 Winner - Team Neural Defenders).
+- **[Bluchart](https://github.com/shivanshSWE-cmd/Bluchart)**: Decentralized, internet-free peer-to-peer encrypted messaging mobile application utilizing Bluetooth Low Energy (BLE) ad-hoc mesh networking built with React Native and TypeScript.
+- **[TradeVision Pro](https://github.com/shivanshSWE-cmd/tradevision-pro)**: Institutional-grade multimodal financial market decoder and neural risk analysis engine.
+- **[Earth OSINT Dashboard](https://github.com/shivanshSWE-cmd/earth-osint-dashboard)**: Geospatial threat intelligence and OSINT visualization dashboard for global incident monitoring.
+- **[Kruti-Type](https://github.com/shivanshSWE-cmd/Kruti-Type)**: Zero-dependency AMOLED Hindi typing speed test engine with authentic Remington QWERTY mapping and Web Audio API synthesized mechanical keyboard acoustics.
+- **[Self-Learning LLM](https://github.com/shivanshSWE-cmd/self-learning-llm)**: Experimental pipeline architecture for autonomous fine-tuning and continuous learning in language models.
 
 ---
 
-### 📊 GitHub Activity & Analytics
+## Education & Achievements
 
-<div align="center">
-
-  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=shivanshSWE-cmd&show_icons=true&theme=dark&count_private=true&hide_border=true&title_color=6366F1&icon_color=6366F1&text_color=94A3B8&bg_color=0F172A" alt="Shivansh's GitHub Stats" />
-  &nbsp;&nbsp;
-  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=shivanshSWE-cmd&layout=compact&theme=dark&hide_border=true&title_color=6366F1&text_color=94A3B8&bg_color=0F172A&hide=html,css" alt="Top Languages" />
-
-  <br/><br/>
-
-  <img src="https://streak-stats.demolab.com?user=shivanshSWE-cmd&theme=dark&hide_border=true&background=0F172A&ring=6366F1&fire=FF4500&currStreakLabel=6366F1" alt="GitHub Streak Stats" />
-
-</div>
+- **Degree**: Bachelor of Technology (B.Tech) in Computer Science & Engineering (AKTU)
+- **Smart India Hackathon (SIH 2026)**: Winner (Team Neural Defenders) — Developed *SentinelShield AI* for voice deepfake detection and citizen protection against cybercrime.
+- **Focus Areas**: Systems Programming, Network Protocol Security, Kernel Observability, Machine Learning Applied Security.
 
 ---
 
-### ⚡ Quick Facts & Interests
+## Connect & Collaborate
 
-- 🔭 I’m currently working on **SentinelShield AI** for Smart India Hackathon 2026.
-- 🌱 I’m currently expanding my knowledge in **Deepfake Detection Architectures** & **Quant Risk Models**.
-- 👯 I’m open to collaborating on **Cybersecurity, OSINT, and Open Source AI Projects**.
-- 💬 Ask me about **Python, AI/ML pipelines, React Native, and OSINT investigation tools**.
-- ⚡ Fun fact: I believe offline communication (P2P Bluetooth) is just as essential as hyper-connected cloud systems!
-
----
-
-### 📫 Connect With Me
-
-<div align="center">
-
-  <a href="https://github.com/shivanshSWE-cmd">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&v=3" alt="GitHub"/>
-  </a>
-  <a href="mailto:shivanshmishra222006+github@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&v=3" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/shivansh-mishra-5220063a5">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&v=3" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/shivanshSWE-cmd/sentinel-shield-ai">
-    <img src="https://img.shields.io/badge/SIH--2026-Neural%20Defenders-138808?labelColor=FF6700&style=for-the-badge&logo=trophy&logoColor=white&v=3" alt="SIH 2026"/>
-  </a>
-
-</div>
-
-<br/>
-
-<div align="center">
-  <sub>Built with ❤️ by Shivansh Mishra (`shivanshSWE-cmd`) | Constantly Innovating & Learning</sub>
-</div>
+- **Website**: [https://shivanshSWE-cmd.github.io](https://shivanshSWE-cmd.github.io)
+- **GitHub**: [https://github.com/shivanshSWE-cmd](https://github.com/shivanshSWE-cmd)
+- **LinkedIn**: [https://www.linkedin.com/in/shivansh-mishra-5220063a5](https://www.linkedin.com/in/shivansh-mishra-5220063a5)
+- **Email**: shivanshmishra222006+github@gmail.com
